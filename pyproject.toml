@@ -1,0 +1,16 @@
+[project]
+name = "prochatbot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.116.1",
+    "langchain-core>=0.3.75",
+    "langchain-groq>=0.3.7",
+    "langchain-tavily>=0.2.11",
+    "langgraph>=0.6.6",
+    "python-dotenv>=1.1.1",
+    "streamlit>=1.49.1",
+    "uvicorn>=0.35.0",
+]
